@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="img" aria-label="Cyber Circuit Section Divider">
+  <defs>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0" />
+      <stop offset="20%" stop-color="#1E293B" stop-opacity="1" />
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.8" />
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="1" />
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.8" />
+      <stop offset="80%" stop-color="#1E293B" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="1" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Base Circuit Trace -->
+  <line x1="20" y1="14" x2="572" y2="14" stroke="url(#lineGrad)" stroke-width="1.5" />
+  <line x1="628" y1="14" x2="1180" y2="14" stroke="url(#lineGrad)" stroke-width="1.5" />
+
+  <!-- Subtle Side Ticks -->
+  <circle cx="480" cy="14" r="2.2" fill="#38BDF8" opacity="0.6" />
+  <circle cx="720" cy="14" r="2.2" fill="#38BDF8" opacity="0.6" />
+  <circle cx="320" cy="14" r="1.8" fill="#475569" opacity="0.7" />
+  <circle cx="880" cy="14" r="1.8" fill="#475569" opacity="0.7" />
+
+  <!-- Animated Scan Pulses -->
+  <rect x="-120" y="12.5" width="120" height="3" rx="1.5" fill="url(#pulseBeam)">
+    <animate attributeName="x" from="-120" to="1200" dur="4.2s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Center Diamond Node -->
+  <g transform="translate(600, 14)">
+    <polygon points="0,-8 10,0 0,8 -10,0" fill="#0B1120" stroke="#38BDF8" stroke-width="1.4" />
+    <polygon points="0,-3.5 4.5,0 0,3.5 -4.5,0" fill="#A78BFA">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" repeatCount="indefinite" />
+    </polygon>
+  </g>
+</svg>

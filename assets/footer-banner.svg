@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84" role="img" aria-label="Obsidian Terminal Footer">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#060913" />
+      <stop offset="50%" stop-color="#0D1322" />
+      <stop offset="100%" stop-color="#060913" />
+    </linearGradient>
+    <linearGradient id="footAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.8" />
+      <stop offset="70%" stop-color="#A78BFA" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, Monaco, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; }
+  </style>
+
+  <rect x="2" y="2" width="1196" height="80" rx="12" fill="url(#footBg)" stroke="#1E293B" stroke-width="1.4" />
+  <rect x="2" y="2" width="1196" height="2.5" rx="1" fill="url(#footAccent)" />
+
+  <!-- Left Status -->
+  <circle cx="34" cy="43" r="5" fill="#10B981">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <text x="50" y="47" fill="#E2E8F0" font-size="13" font-weight="600" class="mono">OPEN TO COLLABORATION &amp; SOFTWARE ENGINEERING OPPORTUNITIES</text>
+
+  <!-- Right Metadata -->
+  <text x="1166" y="47" text-anchor="end" fill="#64748B" font-size="12" class="mono">
+    <tspan fill="#38BDF8">encodev</tspan> · HUIT · Ho Chi Minh City · 2026
+  </text>
+</svg>
